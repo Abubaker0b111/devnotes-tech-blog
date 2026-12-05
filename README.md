@@ -194,8 +194,7 @@ docs/DevNotes.postman_collection.json  API collection
 ## Links
 
 - **Repository:** https://github.com/Abubaker0b111/devnotes-tech-blog
-- **Video demo:** (add Google Drive link: Anyone with the link, Viewer)
-- **Live deployment:** https://devnotes-tech-blog.vercel.app/
+- **Live deployment:**[ https://devnotes-tech-blog.vercel.app/](https://devnotes-tech-blog.vercel.app/)
 
 ## AI tools used
 
